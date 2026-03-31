@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect, useCallback } from "react";
 
-const REP = { name: "Sarah Kim", initials: "SK", title: "Senior SDR — Enterprise, North America", quarter: "Q1 2026", week: "Week 11 of 13", quota: 520000, pipeline: 431000, meetingsTarget: 48, meetingsBooked: 41, emailReplyRate: 16.8, teamAvgReply: 12.1, replyToMeeting: 41, teamAvgMeeting: 32, activitiesWeek: 154, emailAct: 82, callAct: 48, liAct: 24 };
+const REP = { name: "Sarah Kim", initials: "SK", title: "Senior Analyst — Enterprise, North America", quarter: "Q1 2026", week: "Week 11 of 13", quota: 520000, pipeline: 431000, meetingsTarget: 48, meetingsBooked: 41, emailReplyRate: 16.8, teamAvgReply: 12.1, replyToMeeting: 41, teamAvgMeeting: 32, activitiesWeek: 154, emailAct: 82, callAct: 48, liAct: 24 };
 
 const TABS = ["Hot signals", "Re-engage", "New accounts", "Follow-ups"];
 
@@ -125,7 +125,7 @@ function PriorityDot({ priority }) {
   return <span style={{ width: 6, height: 6, borderRadius: "50%", background: c[priority] || c.low, display: "inline-block", flexShrink: 0 }} />;
 }
 
-export default function SDRCockpit() {
+export default function AnalystCockpit() {
   const [activeTab, setActiveTab] = useState("Hot signals");
   const [editingId, setEditingId] = useState(null);
   const [editedMessages, setEditedMessages] = useState({});
@@ -195,7 +195,7 @@ export default function SDRCockpit() {
         <div style={{ display: "flex", alignItems: "center", gap: 8, marginRight: 32 }}>
           <svg width="20" height="20" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="#1D9E75"/><text x="4" y="17" fontSize="13" fontWeight="700" fill="#fff">M</text></svg>
           <span style={{ fontWeight: 600, fontSize: 15, letterSpacing: -0.3 }}>Matillion</span>
-          <span style={{ fontSize: 12, color: "#888", marginLeft: 4 }}>SDR Cockpit</span>
+          <span style={{ fontSize: 12, color: "#888", marginLeft: 4 }}>Analyst Cockpit</span>
         </div>
         <div style={{ display: "flex", gap: 2 }}>
           {["queue", "analytics"].map(v => (
@@ -416,7 +416,7 @@ export default function SDRCockpit() {
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="#fff"/></svg>
             </div>
             <span style={{ fontWeight: 600, fontSize: 13 }}>Claude</span>
-            <span style={{ fontSize: 11, color: "#888" }}>SDR copilot</span>
+            <span style={{ fontSize: 11, color: "#888" }}>Analyst copilot</span>
           </div>
 
           <div style={{ flex: 1, padding: 14, overflowY: "auto", display: "flex", flexDirection: "column", gap: 10 }}>

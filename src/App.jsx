@@ -1,7 +1,7 @@
-import SDRCockpit from './SDRCockpit.jsx'
+import AnalystCockpit from './SDRCockpit.jsx'
 
 function App() {
-  return <SDRCockpit />
+  return <AnalystCockpit />
 }
 
 export default App
